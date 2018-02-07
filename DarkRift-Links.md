@@ -2,11 +2,14 @@ This page contains a list of links to useful DarkRift resources.
 
 ## DarkRift
 - [Official Website](http://darkriftnetworking.com/)
-- [DarkRift 2 Documentation](http://darkriftnetworking.com/DarkRift2/Docs/)
+- [DarkRift GitHub](https://github.com/DarkRiftNetworking)
+
+### DarkRift 2
+- [Documentation](http://darkriftnetworking.com/DarkRift2/Docs/)
 - Bug Tracking & Feature Requests
   - [Retired (BitBucket)](https://bitbucket.org/darkriftnetworking/darkrift/issues)
   - [New (GitHub)](https://github.com/DarkRiftNetworking/DarkRift-Networking/issues)
-- [DarkRift GitHub](https://github.com/DarkRiftNetworking(edited))
+- [Kanban Boards](https://github.com/DarkRiftNetworking/DarkRift-Networking/projects)
 
 ## Community
 - [Community Wiki (You're reading it)](https://github.com/DarkRiftNetworking/DarkRift-Networking/wiki)
