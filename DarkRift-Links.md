@@ -1,4 +1,4 @@
-This page contains a list of links to various useful DarkRift resources
+This page contains a list of links to useful DarkRift resources.
 
 ## DarkRift
 - [Official Website](http://darkriftnetworking.com/)
