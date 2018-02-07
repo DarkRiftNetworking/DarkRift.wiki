@@ -12,5 +12,6 @@ This page contains a list of links to useful DarkRift resources.
 - [Community Wiki (You're reading it)](https://github.com/DarkRiftNetworking/DarkRift-Networking/wiki)
 - DarkRift on Unity Forums
   - [DarkRift 1 Thread](https://forum.unity3d.com/threads/darkrift-fast-and-flexible-cross-platform-networking.320185/)
+  - [DarkRift 2 Thread](https://forum.unity.com/threads/darkrift-networking-2.516271/)
   - [DarkRift 2 WIP Thread](https://forum.unity3d.com/threads/darkrift-networking-2-the-next-level-of-networking.380800/)
 - [Community Discord Invite](https://discordapp.com/invite/cz2FQ6k)
