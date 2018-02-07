@@ -1,0 +1,1 @@
+DarkRift Networking is not responsible for any content or links on this wiki, although we will monitor it nevertheless.
