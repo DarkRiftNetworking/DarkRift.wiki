@@ -18,3 +18,6 @@ This page contains a list of links to useful DarkRift resources.
   - [DarkRift 2 Thread](https://forum.unity.com/threads/darkrift-networking-2.516271/)
   - [DarkRift 2 WIP Thread](https://forum.unity3d.com/threads/darkrift-networking-2-the-next-level-of-networking.380800/)
 - [Community Discord Invite](https://discordapp.com/invite/cz2FQ6k)
+
+# Plugins
+- [Wage's Boilerplate plugin](https://github.com/blubwage/DarkRift2_Boilerplate)
