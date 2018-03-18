@@ -20,5 +20,5 @@ This page contains a list of links to useful DarkRift resources.
 - [Community Discord Invite](https://discordapp.com/invite/cz2FQ6k)
 
 ## Plugins
-- [Wage's Boilerplate plugin](https://github.com/blubwage/DarkRift2_Boilerplate)
+- [Wage's Boilerplate plugin](https://github.com/mwage/DarkRift2_Boilerplate)
 - [MSF-Ported plugins](https://github.com/proepkes/MSF-DarkRiftServer)
