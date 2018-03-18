@@ -21,3 +21,4 @@ This page contains a list of links to useful DarkRift resources.
 
 ## Plugins
 - [Wage's Boilerplate plugin](https://github.com/blubwage/DarkRift2_Boilerplate)
+- [MSF-Ported plugins](https://github.com/proepkes/MSF-DarkRiftServer)
