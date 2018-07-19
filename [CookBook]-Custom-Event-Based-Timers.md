@@ -1,4 +1,5 @@
 # Introduction
+-- This entry is written by NixAJ(Foxter)
 * This page is focused on introducing the user to an event based timer system which can be very useful when working with a limited Tick Rate. 
 * The timers shown below will include the required code to be fully functional.
 * The full scope of functionality is not limited to how it is presented below.
