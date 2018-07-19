@@ -5,7 +5,7 @@
 
 
 # Implementation
-* The first step is to include the two classes below.
+* The first step is to include the two files below.
 
 --EventTimer.cs--
 
