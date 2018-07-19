@@ -1,3 +1,5 @@
+This snippet shows the basics of how to build a standalone Server Host, running in a console.
+
 The following is taken from the DarkRift.Server.Console.exe source code at version 2.1.0.
 ```C#
 using System;
