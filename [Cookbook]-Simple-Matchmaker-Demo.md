@@ -3,7 +3,7 @@ The following is a very trivial example of how to use the matchmaking in DarkRif
 
 # Running the Code
 To run the code you will need the following in the `<plugins>` element of your server to configure the matchmaker.
-```
+```xml
 <plugin type="RoomSystemDemoMatchmaker" load="true">
   <settings discardThreshold="0.2"
             groupDiscardThreshold="0.2"
@@ -41,7 +41,7 @@ would dequeue the group of three integers you just added.
 There are two files to this plugin, one is the matchmaker and the other accepts the commands and queues/cancels the groups.
 
 ## Matchmaker
-```
+```C#
 using DarkRift.Server;
 using DarkRift.Server.Plugins.Matchmaking;
 using System;
@@ -69,7 +69,7 @@ namespace RoomSystemDemo
 ```
 
 ## Command Handler
-```
+```C#
 using DarkRift;
 using DarkRift.Server;
 using DarkRift.Server.Plugins.Matchmaking;
