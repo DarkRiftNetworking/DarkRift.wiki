@@ -34,6 +34,8 @@ This page contains a list of links to useful DarkRift resources.
 
 [Prediction and Reconciliation](http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html)
 
+[Client Side Prediction in Unity](http://www.codersblock.org/blog/client-side-prediction-in-unity-2018)
+
 [Interpolation](http://www.gabrielgambetta.com/entity-interpolation.html)
 
 [Lag Compensation](http://www.gabrielgambetta.com/entity-interpolation.html)
