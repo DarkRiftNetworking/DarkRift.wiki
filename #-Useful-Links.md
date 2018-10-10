@@ -38,7 +38,7 @@ This page contains a list of links to useful DarkRift resources.
 
 [Interpolation](http://www.gabrielgambetta.com/entity-interpolation.html)
 
-[Lag Compensation](http://www.gabrielgambetta.com/entity-interpolation.html)
+[Lag Compensation](http://www.gabrielgambetta.com/lag-compensation.html)
 ### Architecture and Patterns
 [Photon Loadbalancing Article](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
 
