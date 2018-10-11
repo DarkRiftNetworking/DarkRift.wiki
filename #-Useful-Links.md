@@ -26,19 +26,14 @@ This page contains a list of links to useful DarkRift resources.
 ### Networking General
 
 ### Networking for Games
-[[Video] Yasil MMo beginner tutorial series for Darkrift 1](https://www.youtube.com/watch?v=nUylVv9Za7g&list=PLvO7fz6A4uxjdl28Nh7b0i3jSXx4lrJg-)
+[[Video] Yasil MMO beginner tutorial series for Darkrift 1](https://www.youtube.com/watch?v=nUylVv9Za7g&list=PLvO7fz6A4uxjdl28Nh7b0i3jSXx4lrJg-)
 
 [[Video]Overwatch Basic Networking Concepts for FPS](https://www.youtube.com/watch?v=vTH2ZPgYujQ)
 
-[Client-Authorative Server Architecture](http://www.gabrielgambetta.com/client-server-game-architecture.html)
-
-[Prediction and Reconciliation](http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html)
+[Client-Authorative Server Architecture, Prediction and Reconciliation, Interpolation, Lag Compensation](http://www.gabrielgambetta.com/client-server-game-architecture.html)
 
 [Client Side Prediction in Unity](http://www.codersblock.org/blog/client-side-prediction-in-unity-2018)
 
-[Interpolation](http://www.gabrielgambetta.com/entity-interpolation.html)
-
-[Lag Compensation](http://www.gabrielgambetta.com/lag-compensation.html)
 ### Architecture and Patterns
 [Photon Loadbalancing Article](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
 
@@ -50,3 +45,6 @@ This page contains a list of links to useful DarkRift resources.
 
 ### Server Programming Algorithms
 [Steering Behaviors](https://gamedevelopment.tutsplus.com/series/understanding-steering-behaviors--gamedev-12732)
+
+### Other
+[GDPR for developers](https://techblog.bozho.net/gdpr-practical-guide-developers/)
