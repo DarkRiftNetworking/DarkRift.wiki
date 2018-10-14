@@ -21,6 +21,13 @@ This page contains a list of links to useful DarkRift resources.
 - [Wage's Boilerplate plugin](https://github.com/mwage/DarkRift2_Boilerplate)
 - [MSF-Ported plugins](https://github.com/proepkes/MSF-DarkRiftServer)
 
+## Scripts
+This section contains useful code snippets that are not plugins.
+- [Console for headless embedded server](https://garry.tv/2014/04/23/unity-batchmode-console/)
+- [Use unity quaternions outside of Unity(standalone server)](https://gist.github.com/aeroson/043001ca12fe29ee911e)
+- Float Crusher => Convert floats to any size (by Miren) [(first script)](http://hatebin.com/dopbqjqhoo) [(second script)](http://hatebin.com/jejcnyvqsv)
+- [A completly accurate timer for standalone with server performance tracking(by Allmaron)](https://pastebin.com/ntn52LAy)
+
 ## Articles
 
 ### Networking General
