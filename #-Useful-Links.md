@@ -29,6 +29,7 @@ This section contains useful code snippets that are not plugins.
 - [A completly accurate timer for standalone with server performance tracking(by Allmaron)](https://github.com/LestaAllmaron/Clock)
 
 ## Articles
+[A huge collection of networking resources](https://github.com/MFatihMAR/Awesome-Game-Networking)
 
 ### Networking General
 
