@@ -27,6 +27,7 @@ This section contains useful code snippets that are not plugins.
 - [Use unity quaternions outside of Unity(standalone server)](https://gist.github.com/aeroson/043001ca12fe29ee911e)
 - Float Crusher => Convert floats to any size (by Miren) [(first script)](http://hatebin.com/dopbqjqhoo) [(second script)](http://hatebin.com/jejcnyvqsv)
 - [A completly accurate timer for standalone with server performance tracking(by Allmaron)](https://github.com/LestaAllmaron/Clock)
+- [Visual Studio Extension that autogenerates the 'Serialize' and 'Deserialize' methods for classes that implement IDarkRiftSerializable](https://marketplace.visualstudio.com/items?itemName=KristjanHornung.DarkRiftSerializables) 
 
 ## Articles
 [A huge collection of networking resources](https://github.com/MFatihMAR/Awesome-Game-Networking)
