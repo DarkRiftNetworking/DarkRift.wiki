@@ -43,6 +43,10 @@ This section contains useful code snippets that are not plugins.
 
 [Client Side Prediction in Unity](http://www.codersblock.org/blog/client-side-prediction-in-unity-2018)
 
+[DarkRift 2 Tutorial for Unity 3D by MateriaGames/TheUncas](https://materiagame.com/2019/02/06/darkrift-2-networking-for-unity-3d-part-1-concepts)
+
+[Unity Embedded FPS tutorial by Allmaron](https://lestaallmaron.github.io/EmbeddedFPSExample/guide/introduction.html)
+
 ### Architecture and Patterns
 [Photon Loadbalancing Article](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
 
