@@ -39,6 +39,8 @@ This section contains useful code snippets that are not plugins.
 
 [[Video]Overwatch Basic Networking Concepts for FPS](https://www.youtube.com/watch?v=vTH2ZPgYujQ)
 
+[[Video]Unity Multiplayer Tutorial(Darkrift 2) - TicTacToe by HappySpider](https://www.youtube.com/watch?v=wqs39RIXmxc&t=1517s)
+
 [Client-Authorative Server Architecture, Prediction and Reconciliation, Interpolation, Lag Compensation](http://www.gabrielgambetta.com/client-server-game-architecture.html)
 
 [Client Side Prediction in Unity](http://www.codersblock.org/blog/client-side-prediction-in-unity-2018)
