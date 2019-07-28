@@ -21,6 +21,10 @@ This page contains a list of links to useful DarkRift resources.
 - [Wage's Boilerplate plugin](https://github.com/mwage/DarkRift2_Boilerplate)
 - [MSF-Ported plugins](https://github.com/proepkes/MSF-DarkRiftServer)
 
+## Network Listeners
+- [ENET Listener](https://github.com/LestaAllmaron/ENetListener)
+- [WebSocket Listener](https://github.com/flejmer/DarkRift2-WebSocketListener)
+
 ## Scripts
 This section contains useful code snippets that are not plugins.
 - [Console for headless embedded server](https://garry.tv/2014/04/23/unity-batchmode-console/)
