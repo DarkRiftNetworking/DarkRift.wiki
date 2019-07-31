@@ -34,6 +34,7 @@ This section contains useful code snippets that are not plugins.
 - [A completly accurate timer for standalone with server performance tracking(by Allmaron)](https://github.com/LestaAllmaron/Clock)
 - [Visual Studio Extension that autogenerates the 'Serialize' and 'Deserialize' methods for classes that implement IDarkRiftSerializable](https://marketplace.visualstudio.com/items?itemName=KristjanHornung.DarkRiftSerializables)
 - [DarkRift UnityClient Extension Methods - Useful 1 liners for sending & receiving messages](https://github.com/Reousa/darkrift-client-extension) 
+- [DarkRift Extension] - A collection of DR2 Extension Methods, Interfaces & one-liners for (de)serializing, sending & receiving messages. (https://github.com/Reousa/darkrift-extension)
 
 ## Articles
 [A huge collection of networking resources](https://github.com/MFatihMAR/Awesome-Game-Networking)
