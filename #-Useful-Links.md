@@ -8,6 +8,7 @@ This page contains a list of links to useful DarkRift resources.
 - [Documentation](http://darkriftnetworking.com/DarkRift2/Docs/)
 - [Bug Tracking & Feature Requests](https://github.com/DarkRiftNetworking/DarkRift-Networking/issues)
 - [Kanban Boards](https://github.com/DarkRiftNetworking/DarkRift-Networking/projects)
+- [A performance benchmark between DR2 & other popular networking frameworks](https://github.com/nxrighthere/BenchmarkNet/wiki/Benchmark-Results)
 
 # Community
 - [Community Wiki (You're reading it)](https://github.com/DarkRiftNetworking/DarkRift-Networking/wiki)
