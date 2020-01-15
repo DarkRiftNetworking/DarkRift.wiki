@@ -70,7 +70,7 @@ This section contains useful code snippets that are not plugins.
 [Steering Behaviors](https://gamedevelopment.tutsplus.com/series/understanding-steering-behaviors--gamedev-12732)
 
 ### Deploying servers
-[Digital Ocean \w docker](https://www.youtube.com/watch?time_continue=1212&v=BI03pa3D7Vk&feature=emb_logo)
+[Digital Ocean \w docker](https://www.youtube.com/watch?v=BI03pa3D7Vk&feature=emb_logo)
 This will require some modification for DarkRift based servers, you'll need to change the ports from `26000/udp` to `4296/udp` and `4296/tcp`.
 
 ### Other
