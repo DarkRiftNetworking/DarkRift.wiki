@@ -26,6 +26,7 @@ This page contains a list of links to useful DarkRift resources.
 - [ENET Listener](https://github.com/LestaAllmaron/ENetListener)
 - [WebSocket Listener](https://github.com/flejmer/DarkRift2-WebSocketListener)
 - [Steamworks Listener](https://github.com/Derek-R-S/DarkRift2_SteamworksP2P)
+- [Steamworks P2P Socket Listener](https://github.com/nico1207/DarkRift2_Steamworks_P2P_Sockets)
 
 ## Scripts
 This section contains useful code snippets that are not plugins.
