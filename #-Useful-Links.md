@@ -74,5 +74,7 @@ This section contains useful code snippets that are not plugins.
 [Digital Ocean \w docker](https://www.youtube.com/watch?v=BI03pa3D7Vk&feature=emb_logo)
 This will require some modification for DarkRift based servers, you'll need to change the ports from `26000/udp` to `4296/udp` and `4296/tcp`.
 
+[Microsoft PlayFab + DarkRift tutorial](https://dev.to/robodoig/unity-multiplayer-bottom-to-top-46cj#introduction)
+
 ### Other
 [GDPR for developers](https://techblog.bozho.net/gdpr-practical-guide-developers/)
