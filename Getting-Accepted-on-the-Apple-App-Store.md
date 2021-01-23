@@ -14,4 +14,4 @@ Once approved, Apple seem to be much more lax on accepting apps so it may be pos
 ## Operation on non-blocking socket would block
 An additional issue currently seen on iOS devices (often as a symptom of the above) is a `System.Net.Sockets.SocketException (0x80004005): Operation on non-blocking socket would block` during connection with the Bichannel Listener.
 
-This is caused when the socket times out while waiting for the inbound UDP packet during the handshake. This is usually seen during the app store approval process because the UDP packet is obviously blocked but can occurr outside the app store approval process if the packet never arrives.
+This is caused when the socket times out while waiting for the inbound TCP or UDP packets during the handshake (one would normally expect the exception to mention the time out as it does on every other platform!) This is usually seen during the app store approval process because the UDP packet is obviously blocked but can occur outside the app store approval process if the handshake is interrupted.
