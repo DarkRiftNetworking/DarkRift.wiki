@@ -60,7 +60,7 @@ This section contains useful code snippets that are not plugins.
 
 [Comprehensive Standalone Tutorial by Robodiog](https://dev.to/robodoig/unity-multiplayer-bottom-to-top-46cj)
 
-[Embedded RPG tutorial by Ace (https://benderj.com/)
+[Embedded RPG tutorial by Ace](https://www.benderj.com/)
 
 ### Architecture and Patterns
 [Photon Loadbalancing Article](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
