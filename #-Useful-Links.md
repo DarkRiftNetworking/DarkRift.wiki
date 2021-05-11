@@ -58,6 +58,10 @@ This section contains useful code snippets that are not plugins.
 
 [Unity Embedded FPS tutorial by Allmaron](https://lukestampfli.github.io/EmbeddedFPSExample/guide/introduction.html)
 
+[Comprehensive Standalone Tutorial by Robodiog](https://dev.to/robodoig/unity-multiplayer-bottom-to-top-46cj)
+
+[Embedded RPG tutorial by Ace (https://benderj.com/)
+
 ### Architecture and Patterns
 [Photon Loadbalancing Article](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
 
