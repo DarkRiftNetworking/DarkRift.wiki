@@ -19,7 +19,7 @@ dotnet Lib/DarkRift.Server.Console.dll
 _Note: use for testing only, the server will exit when you close the terminal, run as a service in production_
 
 ## Creating a service
-Add the following to a file called `ect/systemd/system/dr.service`
+Add the following to a file called `etc/systemd/system/dr.service`
 ```systemd
 [Unit]
 Description=DR Service
