@@ -62,6 +62,7 @@ This section contains useful code snippets that are not plugins.
 
 [Embedded RPG tutorial by Ace](https://www.benderj.com/)
 
+[[Video]How to make a multiplayer game with DarkRift 2 series](https://www.youtube.com/watch?v=P1SayM0sqcA&list=PLJ-eQ5jYmzWRkfU5XkyIzwxohyrLfX9ky&ab_channel=MemoryLeak)
 ### Architecture and Patterns
 [Photon Loadbalancing Article](https://doc.photonengine.com/en-us/onpremise/current/applications/loadbalancing/application)
 
